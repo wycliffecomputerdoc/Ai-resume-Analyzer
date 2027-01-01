@@ -22,6 +22,7 @@
 2. ⚙️ [Tech Stack](#tech-stack)
 3. 🔋 [Features](#features)
 4. 🤸 [Quick Start](#quick-start)
+5. 🚀 [Hosting](#hosting)
 
 ## <a name="introduction">✨ Introduction</a>
 
@@ -98,3 +99,7 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
+
+## <a name="hosting">🚀 Hosting</a>
+
+Deploy the app to [Vercel](https://vercel.com/new) by importing this repository. Keep the project root at the repository root, use `npm ci` to install dependencies and `npm run build` as the build command, and leave the output directory at its detected default. Vercel will provide a public URL when the deployment completes.
